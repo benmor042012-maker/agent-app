@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:45:09+00:00",
+ "updated": "2026-12-18T20:53:31+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -80,7 +80,7 @@
    "status": "active",
    "per_day": 3,
    "goal": "1,000 real subscribers",
-   "published": 17,
+   "published": 14,
    "today": 2,
    "last": {
     "account": "ultraclipsil",
@@ -93,8 +93,8 @@
     "likes": null,
     "read_on": null
    },
-   "views_known": 48,
-   "views_posts": 8,
+   "views_known": 38,
+   "views_posts": 5,
    "best": {
     "account": "ultraclipsil",
     "slug": "uc-san-andreas-myths",
@@ -186,39 +186,6 @@
    "views": null,
    "likes": null,
    "read_on": null
-  },
-  {
-   "account": "ultraclipsil",
-   "slug": "uc-smii7y-gta-horse-2026-12-12",
-   "at": "2026-12-12T11:09:40+00:00",
-   "day": "2026-12-12",
-   "link": "https://www.youtube.com/watch?v=RqgAr4tclGQ",
-   "thumb": null,
-   "views": 1,
-   "likes": 0,
-   "read_on": "2026-12-17"
-  },
-  {
-   "account": "ultraclipsil",
-   "slug": "uc-smii7y-gta-boat-2026-12-12",
-   "at": "2026-12-12T11:09:40+00:00",
-   "day": "2026-12-12",
-   "link": "https://www.youtube.com/watch?v=4eZAivGqDHc",
-   "thumb": null,
-   "views": 5,
-   "likes": 0,
-   "read_on": "2026-12-17"
-  },
-  {
-   "account": "ultraclipsil",
-   "slug": "uc-smii7y-gta-golf-2026-12-12",
-   "at": "2026-12-12T11:09:42+00:00",
-   "day": "2026-12-12",
-   "link": "https://www.youtube.com/watch?v=4kpWtw0pYc0",
-   "thumb": "thumbs/uc-smii7y-gta-golf-2026-12-12.jpg",
-   "views": 4,
-   "likes": 0,
-   "read_on": "2026-12-17"
   },
   {
    "account": "builderstudio6",
