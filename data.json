@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:07:45+00:00",
+ "updated": "2026-12-18T21:12:12+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -14,11 +14,11 @@
    "today": 3,
    "last": {
     "account": "builderstudio6",
-    "slug": "bs6-agent-dashboard",
-    "at": "2026-12-18T21:06:05+00:00",
+    "slug": "bs6-agent-dashboard-v2",
+    "at": "2026-12-18T21:12:11+00:00",
     "day": "2026-12-18",
-    "link": "https://www.instagram.com/reel/DhGrWuESTXC/",
-    "thumb": "thumbs/bs6-agent-dashboard.jpg",
+    "link": "https://www.instagram.com/reel/DhGr_g9BkGp/",
+    "thumb": "thumbs/bs6-agent-dashboard-v2.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -530,11 +530,11 @@
   },
   {
    "account": "builderstudio6",
-   "slug": "bs6-agent-dashboard",
-   "at": "2026-12-18T21:06:05+00:00",
+   "slug": "bs6-agent-dashboard-v2",
+   "at": "2026-12-18T21:12:11+00:00",
    "day": "2026-12-18",
-   "link": "https://www.instagram.com/reel/DhGrWuESTXC/",
-   "thumb": "thumbs/bs6-agent-dashboard.jpg",
+   "link": "https://www.instagram.com/reel/DhGr_g9BkGp/",
+   "thumb": "thumbs/bs6-agent-dashboard-v2.jpg",
    "views": null,
    "likes": null,
    "read_on": null
