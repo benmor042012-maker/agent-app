@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:53:31+00:00",
+ "updated": "2026-12-18T21:07:45+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -10,15 +10,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "leads for the website business",
-   "published": 21,
-   "today": 2,
+   "published": 22,
+   "today": 3,
    "last": {
     "account": "builderstudio6",
-    "slug": "bs6-bike-repair-gil-he",
-    "at": "2026-12-18T14:45:01+00:00",
+    "slug": "bs6-agent-dashboard",
+    "at": "2026-12-18T21:06:05+00:00",
     "day": "2026-12-18",
-    "link": "https://www.instagram.com/reel/DhFgc3qTWdR/",
-    "thumb": "thumbs/bs6-bike-repair-gil-he.jpg",
+    "link": "https://www.instagram.com/reel/DhGrWuESTXC/",
+    "thumb": "thumbs/bs6-agent-dashboard.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -524,6 +524,17 @@
    "day": "2026-12-18",
    "link": "https://www.youtube.com/watch?v=PqqmT2YWB6M",
    "thumb": "thumbs/uc-squad-ps6-2027.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-agent-dashboard",
+   "at": "2026-12-18T21:06:05+00:00",
+   "day": "2026-12-18",
+   "link": "https://www.instagram.com/reel/DhGrWuESTXC/",
+   "thumb": "thumbs/bs6-agent-dashboard.jpg",
    "views": null,
    "likes": null,
    "read_on": null
