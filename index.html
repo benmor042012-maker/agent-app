@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f1a">
+<title>סוכן התוכן</title>
+<meta name="description" content="הסוכן שמכין ומעלה את הסרטונים של Ben Mor Website: מה עלה, כמה צפיות, ומתי הריצה הבאה.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/*FONTFACE*/
+:root{--ink:#0b0f1a;--panel:#121a2b;--line:rgba(255,255,255,.08);--txt:#eef2f8;--mute:#8d97ab;--acc:#45f0b8;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{background:var(--ink)}
+body{background:var(--ink);color:var(--txt);font:16px/1.5 Rubik,system-ui,sans-serif;padding:calc(12px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom));max-width:620px;margin:0 auto;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
+h2{font-size:20px;font-weight:700;margin:28px 4px 12px}
+.mute{color:var(--mute)}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--acc);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:19px;flex:none}
+.brand b{display:block;font-size:19px;line-height:1.2}.brand span{font-size:14px;color:var(--mute)}
+.pill{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:15px;font-weight:500;white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--acc);animation:pulse 1.6s infinite}
+.pill.off .dot{background:#ff6b6b;animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(69,240,184,.6)}100%{box-shadow:0 0 0 10px rgba(69,240,184,0)}}
+</style>
+<header class="top">
+  <div class="brand"><div class="logo" aria-hidden="true">BM</div><div><b>סוכן התוכן</b><span>Ben Mor Website</span></div></div>
+  <div class="pill" id="state"><div class="dot"></div><span id="stateTxt">טוען…</span></div>
+</header>
+
+<style>
+.stage{position:relative;overflow:hidden;aspect-ratio:1/1}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.slabel{position:absolute;top:14px;inset-inline-start:16px;font-size:15px;font-weight:700}
+.slabel small{font-weight:400;color:var(--mute);margin-inline-start:6px}
+.sum{position:absolute;inset-inline:0;bottom:0;padding:18px;text-align:center;background:linear-gradient(transparent,rgba(11,15,26,.92) 45%);opacity:0;transition:opacity .6s}
+.sum.on{opacity:1}
+.sum b{display:block;font-size:clamp(24px,7vw,34px);font-weight:800;line-height:1.15}
+.sum b em{font-style:normal;color:var(--acc)}
+.sum span{display:block;margin-top:6px;font-size:15px;color:var(--mute)}
+.ctl{position:absolute;top:10px;inset-inline-end:10px;padding:8px 14px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:rgba(18,26,43,.9);font-size:14px}
+.steps{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.step{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 4px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:13px;color:var(--mute);white-space:nowrap}
+.step i{font-style:normal;flex:none;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:11px;border:2px solid currentColor}
+.step.on{background:var(--acc);color:var(--ink);border-color:var(--acc);font-weight:700}
+.step.done{color:var(--txt)}.step.done i{background:var(--acc);border-color:var(--acc);color:var(--ink)}
+</style>
+<section class="card stage" aria-label="הסוכן">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="slabel">הסוכן <small id="sub">מתעורר…</small></div>
+  <button class="ctl" id="ctl" type="button">דלג</button>
+  <div class="sum" id="sum" aria-live="polite"><b id="sumB"></b><span id="sumS"></span></div>
+</section>
+<nav class="steps" id="steps" aria-label="שלבי העבודה"></nav>
+
+<style>
+.next{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;padding:16px 18px;margin-top:14px}
+.next b{font-size:17px}.next .t{font-size:20px;font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums;white-space:nowrap}
+.acc{padding:16px 18px;margin-bottom:12px}
+.acc .h{display:flex;align-items:center;gap:12px}
+.acc .h svg{flex:none}
+.acc .h b{display:block;font-size:17px}.acc .h span{font-size:14px;color:var(--mute)}
+.acc .h .st{margin-inline-start:auto;font-size:13px;padding:4px 10px;border-radius:999px;background:rgba(69,240,184,.12);color:var(--acc);white-space:nowrap}
+.acc .h .st.no{background:rgba(255,107,107,.12);color:#ff8a8a}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;text-align:center}
+.nums div{background:rgba(255,255,255,.03);border-radius:12px;padding:10px 4px}
+.nums b{display:block;font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
+.nums span{font-size:13px;color:var(--mute)}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.07);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:99px}
+.acc .f{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:14px;color:var(--mute)}
+.acc .f a{color:var(--acc);text-decoration:none;font-weight:500}
+</style>
+<section class="card next" aria-label="הריצה הבאה"><div><b id="nxName">הריצה הבאה</b><div class="mute" id="nxWhen"></div></div><div class="t" id="nxT">--:--</div></section>
+<h2>החשבונות</h2>
+<div id="accs"></div>
+
+<style>
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;padding:14px}
+.day{display:flex;flex-direction:column;align-items:center;gap:5px}
+.day .l{font-size:13px;color:var(--mute)}
+.day.today .l{color:var(--acc);font-weight:700}
+.day .c{font-size:12px;color:var(--mute)}
+.day img,.day .e{width:100%;aspect-ratio:9/16;border-radius:7px;object-fit:cover;background:rgba(255,255,255,.04);display:block}
+.day .e{border:1px dashed rgba(255,255,255,.1);background:none}
+</style>
+<h2>השבוע <span class="mute" style="font-size:15px;font-weight:400">כל מה שעלה בפועל</span></h2>
+<section class="card week" id="week" aria-label="השבוע"></section>
+
+<style>
+.list{padding:6px 0}
+.row{display:flex;align-items:center;gap:12px;padding:10px 16px;text-decoration:none;min-height:44px}
+.row+.row{border-top:1px solid var(--line)}
+.row img,.row .e{width:46px;height:82px;border-radius:8px;object-fit:cover;flex:none;background:rgba(255,255,255,.05)}
+.row b{display:block;font-size:15px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row span{font-size:13px;color:var(--mute)}
+.row .v{margin-inline-start:auto;text-align:center;flex:none}
+.row .v b{font-size:18px;font-weight:800}
+.more{display:block;width:100%;padding:14px;border:0;border-top:1px solid var(--line);background:none;color:var(--acc);font-weight:500;min-height:44px}
+</style>
+<h2>עלו לאחרונה</h2>
+<section class="card list" id="list" aria-label="עלו לאחרונה"></section>
+
+<style>
+.ready{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px;text-align:center}
+.ready b{display:block;font-size:26px;font-weight:800}.ready span{font-size:13px;color:var(--mute)}
+footer{margin-top:24px;text-align:center;font-size:14px;color:var(--mute)}
+footer button{margin-top:10px;padding:10px 20px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+</style>
+<h2>מוכן לפרסום</h2>
+<section class="card ready" id="ready" aria-label="מוכן לפרסום"></section>
+<footer><div id="upd"></div><div>עלות: ₪0 בחודש</div><button id="refresh" type="button">רענון נתונים</button></footer>
+
+<script>
+{
+const REMOTE='https://raw.githubusercontent.com/benmor042012-maker/agent-app/main/';
+const ACC='#45f0b8';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NAMES={builderstudio6:'builderstudio6',building:'building',ultraclipsil:'UltraClipsIL'};
+const PLAT={instagram:'אינסטגרם',youtube:'יוטיוב'};
+const STATUS={active:'פעיל',paused:'מושהה',waiting_for_github:'ממתין'};
+let D=null, BASE='';
+const tz='Asia/Jerusalem';
+const ilParts=d=>Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hour12:false}).formatToParts(d).map(p=>[p.type,p.value]));
+const WD={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+const ilDate=d=>{const p=ilParts(d);return `${p.year}-${p.month}-${p.day}`};
+const ago=iso=>{const s=(Date.now()-new Date(iso))/1000;if(s<3600)return `לפני ${Math.max(1,Math.round(s/60))} דק׳`;if(s<86400)return `לפני ${Math.round(s/3600)} שע׳`;const d=Math.round(s/86400);return d==1?'אתמול':`לפני ${d} ימים`};
+const dm=s=>s?s.slice(8,10)+'.'+s.slice(5,7):'';
+function icon(p,s=40){return p=='instagram'
+ ?`<svg width="${s}" height="${s}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><rect x="11" y="11" width="18" height="18" rx="5" fill="none" stroke="#e1306c" stroke-width="2.6"/><circle cx="20" cy="20" r="4.2" fill="none" stroke="#e1306c" stroke-width="2.6"/><circle cx="25.4" cy="14.6" r="1.3" fill="#e1306c"/></svg>`
+ :`<svg width="${s}" height="${s}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><rect x="9" y="12.5" width="22" height="15" rx="4" fill="#ff2b2b"/><path d="M17.5 16.3 24 20l-6.5 3.7z" fill="#fff"/></svg>`}
+const img=p=>p&&p.thumb?`<img src="${esc(BASE+p.thumb)}" alt="" loading="lazy" width="46" height="82">`:'<div class="e"></div>';
+
+// ---------- data
+async function load(){
+  const tries=[];
+  if(window.SNAP)tries.push(['',async()=>window.SNAP]);
+  else{tries.push([REMOTE,async()=>{const r=await fetch(REMOTE+'data.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;return r.json()}]);
+       tries.push(['',async()=>{const r=await fetch('data.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;return r.json()}]);}
+  for(const [b,f] of tries){try{const d=await f();BASE=b;return d}catch(e){}}
+  return null;
+}
+function render(){
+  if(!D){$('stateTxt').textContent='אין חיבור';$('upd').textContent='לא הצלחתי לטעון נתונים. נסה רענון.';return}
+  const st=$('state');st.classList.toggle('off',D.paused);$('stateTxt').textContent=D.paused?'מושהה':'פועל';
+  const today=ilDate(new Date());
+  // accounts
+  $('accs').innerHTML=D.accounts.map(a=>{
+    const t=a.posts_today??D.posts.filter(p=>p.account==a.id&&ilDate(new Date(p.at))==today).length;
+    return `<article class="card acc"><div class="h">${icon(a.platform)}<div><b>${esc(NAMES[a.id]||a.name)}</b><span>${PLAT[a.platform]||''}</span></div><div class="st${a.status=='active'?'':' no'}">${esc(STATUS[a.status]||a.status)}</div></div>
+    <div class="nums"><div><b>${a.published}</b><span>עלו סה״כ</span></div><div><b>${t}/${a.per_day}</b><span>היום</span></div><div><b>${a.views_known.toLocaleString('he-IL')}</b><span>צפיות שנמדדו</span></div></div>
+    <div class="bar" role="img" aria-label="היום ${t} מתוך ${a.per_day}"><i style="width:${Math.min(100,t/a.per_day*100)}%"></i></div>
+    <div class="f"><span>${a.best?`הכי נצפה: ${a.best.views.toLocaleString('he-IL')} צפיות`:'עוד אין מדידה'}${a.stats_read_on?` · נמדד ${dm(a.stats_read_on)}`:''}</span>${a.last&&a.last.link?`<a href="${esc(a.last.link)}" target="_blank" rel="noopener">לאחרון ↗</a>`:''}</div></article>`}).join('');
+  // week (Sun..Sat, Israel)
+  const p=ilParts(new Date()), wd=WD[p.weekday], days=[];
+  for(let i=0;i<7;i++){const d=new Date(Date.now()+(i-wd)*864e5);days.push(ilDate(d))}
+  const L=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
+  $('week').innerHTML=days.map((d,i)=>{const ps=D.posts.filter(x=>x.day==d);return `<div class="day${d==today?' today':''}"><div class="l">${L[i]}</div>${ps.slice(0,4).map(x=>x.thumb?`<img src="${esc(BASE+x.thumb)}" alt="" loading="lazy">`:'<div class="e"></div>').join('')||'<div class="e"></div>'}<div class="c">${ps.length||''}</div></div>`}).join('');
+  // list
+  const all=D.posts.slice().reverse();let n=12;
+  const drawList=()=>{$('list').innerHTML=all.slice(0,n).map(x=>`<a class="row" href="${esc(x.link||'#')}" target="_blank" rel="noopener">${img(x)}<div><b>${esc(x.slug.replace(/^(bs6|uc)-/,'').replace(/-/g,' '))}</b><span>${esc(NAMES[x.account])} · ${ago(x.at)}</span></div><div class="v">${x.views!=null?`<b>${x.views.toLocaleString('he-IL')}</b><span>צפיות ${dm(x.read_on)}</span>`:'<span>עוד לא<br>נמדד</span>'}</div></a>`).join('')+(n<all.length?'<button class="more" id="more" type="button">עוד</button>':'');
+    const m=$('more');if(m)m.onclick=()=>{n+=12;drawList()}};
+  drawList();
+  // ready
+  const b=D.bank||{};
+  $('ready').innerHTML=[[ (b['builderstudio6']||0)+(b['builderstudio6-showcase']||0),'ריילס לעסק'],[b['builderstudio6-carousels']||0,'קרוסלות'],[b['ultraclipsil']||0,'UltraClipsIL']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+  const u=new Date(D.updated);$('upd').textContent=`הנתונים עודכנו ${ago(D.updated)} (${dm(ilDate(u))} ${ilParts(u).hour}:${ilParts(u).minute})`;
+  tick();
+}
+function nextRun(){
+  const now=new Date(), p=ilParts(now), wd=WD[p.weekday], mins=+p.hour*60+ +p.minute;let best=null;
+  for(const s of D.schedule){const [h,m]=s.time.split(':').map(Number);for(let k=0;k<8;k++){const d=(wd+k)%7;if(!s.days.includes(d))continue;const dt=k*1440+h*60+m-mins;if(dt<=0)continue;if(!best||dt<best.dt)best={s,dt,k};break}}
+  return best;
+}
+function tick(){
+  if(!D)return;const b=nextRun();if(!b)return;
+  $('nxName').textContent='הריצה הבאה: '+b.s.name;
+  $('nxWhen').textContent=(b.k==0?'היום':b.k==1?'מחר':'בעוד '+b.k+' ימים')+' ב-'+b.s.time;
+  const h=Math.floor(b.dt/60),m=b.dt%60;$('nxT').textContent=h?`עוד ${h} שע׳ ${m} דק׳`:`עוד ${m} דק׳`;
+}
+setInterval(tick,20000);
+
+// ---------- stage: plays once, then rests
+const STEPS=[[0,'מחקר'],[2.2,'רעיון'],[4,'יצירה'],[7,'בדיקה'],[8.8,'העלאה']];
+const SUBS=['קורא מה עבד…','חושב על רעיונות…','מכין סרטונים…','בודק איכות…','מעלה לחשבונות…'];
+const END=11.4;
+$('steps').innerHTML=STEPS.map((s,i)=>`<div class="step" id="st${i}"><i>${i+1}</i>${s[1]}</div>`).join('');
+let T0=0,running=false;
+const cv=$('cv'),cx=cv.getContext('2d');let W=0,H=0,K=1;
+function size(){const r=cv.getBoundingClientRect();K=Math.min(3,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*K;cv.height=H*K;if(!running&&D)draw(END)}
+size();addEventListener('resize',size);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eo=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},seg=(t,a,b)=>cl((t-a)/(b-a));
+const rnd=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r);cx.closePath()}
+const IM=[];
+function thumbs(){IM.length=0;for(const p of D.posts.slice().reverse())if(p.thumb&&IM.length<40){const i=new Image();i.src=BASE+p.thumb;IM.push(i)}}
+function thumb(k,x,y,w,h,a=1){if(w<2||!IM.length)return;const im=IM[k%IM.length];cx.save();cx.globalAlpha=a;rr(x-w/2,y-h/2,w,h,Math.min(5,w/4));cx.clip();if(im.complete&&im.naturalWidth)cx.drawImage(im,x-w/2,y-h/2,w,h);else{cx.fillStyle='#2a3550';cx.fill()}cx.restore()}
+const N=120,PTS=[];for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),th=i*2.399963;PTS.push([Math.cos(th)*r,y,Math.sin(th)*r])}
+const NB=[];for(let i=0;i<N;i++){const d=PTS.map((p,j)=>[j,(p[0]-PTS[i][0])**2+(p[1]-PTS[i][1])**2+(p[2]-PTS[i][2])**2]).filter(e=>e[0]>i).sort((a,b)=>a[1]-b[1]);for(const e of d.slice(0,2))NB.push([i,e[0]])}
+const TAGS=['טרנד','סיפור','דמויות','מוזיקה','קול','כיתוב'];
+function proj(p,t,R,c){const a=t*.4+ez(seg(t,2.2,4))*1.2+ez(seg(t,8.8,11))*2,b=.32;let x=p[0]*Math.cos(a)+p[2]*Math.sin(a),z=-p[0]*Math.sin(a)+p[2]*Math.cos(a),y=p[1];const y2=y*Math.cos(b)-z*Math.sin(b),z2=y*Math.sin(b)+z*Math.cos(b);const f=4/(4-z2);return{x:c.x+x*R*f,y:c.y+y2*R*f,z:z2,f}}
+function pill(x,y,a,txt,fill){cx.save();cx.globalAlpha=a;cx.font=`${fill?700:500} ${Math.round(W*.036)}px Rubik`;const w=cx.measureText(txt).width+W*.06,h=W*.075;cx.fillStyle=fill||'rgba(18,26,43,.95)';rr(x-w/2,y-h/2,w,h,h/2);cx.fill();if(!fill){cx.strokeStyle='rgba(69,240,184,.55)';cx.lineWidth=1.5;cx.stroke()}cx.fillStyle=fill?'#0b0f1a':'#eef2f8';cx.textAlign='center';cx.textBaseline='middle';cx.fillText(txt,x,y+1);cx.restore()}
+function netIcon(kind,x,y,s,a){cx.save();cx.globalAlpha=a;cx.translate(x,y);cx.fillStyle='#fff';cx.beginPath();cx.arc(0,0,s/2,0,7);cx.fill();cx.lineWidth=s*.07;
+  if(kind=='instagram'){cx.strokeStyle='#e1306c';rr(-s*.24,-s*.24,s*.48,s*.48,s*.13);cx.stroke();cx.beginPath();cx.arc(0,0,s*.11,0,7);cx.stroke()}
+  else{cx.fillStyle='#ff2b2b';rr(-s*.27,-s*.19,s*.54,s*.38,s*.1);cx.fill();cx.fillStyle='#fff';cx.beginPath();cx.moveTo(-s*.07,-s*.1);cx.lineTo(s*.12,0);cx.lineTo(-s*.07,s*.1);cx.closePath();cx.fill()}cx.restore()}
+let LINES=[];
+function draw(t){
+  cx.setTransform(K,0,0,K,0,0);cx.clearRect(0,0,W,H);
+  const idle=t>=END, sc={x:W/2+W*.14*(1-ez(seg(t,1.8,2.6))),y:H*.47};
+  const R=W*(.14+.14*eo(seg(t,.2,2.2))+.03*ez(seg(t,4,5.5)))*(1-.45*ez(seg(t,8.6,9.4)));
+  const C={x:W*.06,y:H*.2,w:W*.46,h:H*.5};
+  const ca=eo(seg(t,0,.4))*(1-ez(seg(t,1.9,2.5)));
+  if(ca>0){cx.save();cx.globalAlpha=ca;cx.fillStyle='#f4f6fb';rr(C.x,C.y,C.w,C.h,14);cx.fill();
+    cx.fillStyle='#1b2236';cx.font=`700 ${W*.034}px Rubik`;cx.textAlign='right';cx.textBaseline='middle';cx.fillText('מה עבד השבוע',C.x+C.w-W*.04,C.y+H*.06);
+    const scan=C.y+H*.1+(C.h-H*.12)*cl(t/1.9);
+    LINES.forEach((l,i)=>{const y=C.y+H*.13+i*H*.075;const hit=scan>y;cx.font=`${hit?700:500} ${W*.03}px Rubik`;cx.fillStyle=hit?'#0b0f1a':'#9aa3b5';cx.textAlign='right';cx.fillText(l[0],C.x+C.w-W*.04,y);if(l[1]){cx.textAlign='left';cx.fillStyle=hit?'#1d8f6c':'#9aa3b5';cx.font=`500 ${W*.026}px Rubik`;cx.fillText(l[1],C.x+W*.04,y)}});
+    cx.fillStyle='rgba(69,240,184,.3)';cx.fillRect(C.x,scan-1.5,C.w,3);cx.restore()}
+  const app=i=>.3+i/N*1.7;
+  const P=PTS.map((p,i)=>{const q={i,...proj(p,t,R,sc)};const u=eo(seg(t,app(i),app(i)+.6));if(u>=1)return q;const sx=C.x+C.w*(.2+.6*rnd(i)),sy=C.y+H*.13+(i%Math.max(1,LINES.length))*H*.075;return{...q,x:sx+(q.x-sx)*u,y:sy+(q.y-sy)*u-H*.08*Math.sin(u*Math.PI)}});
+  const think=Math.sin(seg(t,2.2,4.1)*Math.PI);
+  const la=idle?.18:(.12+.35*think)*(1-ez(seg(t,4.4,5.6))+ez(seg(t,8.8,9.6)));
+  if(la>.01){cx.lineWidth=1;for(const[a,b]of NB){if(!idle&&t<app(Math.max(a,b))+.6)continue;const p=P[a],q=P[b];cx.strokeStyle=`rgba(69,240,184,${la*(.35+.65*((p.z+q.z)/2+1)/2)})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}
+  for(let k=0;k<3;k++){const u=seg(t,2.3+k*.5,3.4+k*.5);if(u>0&&u<1){cx.strokeStyle=`rgba(69,240,184,${.5*(1-u)})`;cx.lineWidth=2;cx.beginPath();cx.arc(sc.x,sc.y,R*(1+u*.7),0,7);cx.stroke()}}
+  const qa=seg(t,7,8.6);
+  for(const q of P.slice().sort((a,b)=>a.z-b.z)){
+    if(!idle&&t<app(q.i))continue;
+    const o=(q.i*.37)%1, on=back(seg(t,4+o*2.4,4.4+o*2.4)), off=ez(seg(t,8.6+(q.i*.61%1)*1.2,9+(q.i*.61%1)*1.2)), s=idle?0:on*(1-off), dep=(q.z+1)/2;
+    if(s>.02){const w=W*.075*q.f*s*(.75+.25*dep);thumb(q.i,q.x,q.y,w,w*16/9,.55+.45*dep);
+      if(qa>0&&dep>.5&&rnd(q.i)<qa){cx.fillStyle=ACC;cx.beginPath();cx.arc(q.x+w*.32,q.y-w*.62,w*.17,0,7);cx.fill();cx.strokeStyle='#0b0f1a';cx.lineWidth=Math.max(1.2,w*.05);cx.beginPath();cx.moveTo(q.x+w*.25,q.y-w*.62);cx.lineTo(q.x+w*.3,q.y-w*.56);cx.lineTo(q.x+w*.4,q.y-w*.69);cx.stroke()}}
+    if(s<.98){cx.fillStyle=`rgba(${dep>.5?'238,242,248':'141,151,171'},${(.35+.65*dep)*(1-s)})`;cx.beginPath();cx.arc(q.x,q.y,(1.4+1.8*dep)*q.f*W/400,0,7);cx.fill()}
+  }
+  if(qa>0&&qa<1){cx.strokeStyle=`rgba(69,240,184,.8)`;cx.lineWidth=3;cx.beginPath();cx.arc(sc.x,sc.y,R*1.12,-Math.PI/2,-Math.PI/2+qa*Math.PI*2);cx.stroke()}
+  TAGS.forEach((g,i)=>{const t0=2.4+i*.2,a=eo(seg(t,t0,t0+.3))*(1-ez(seg(t,4.1,4.5)));if(a<=0)return;const ang=-Math.PI/2+i*Math.PI*2/TAGS.length+.3,x=sc.x+Math.cos(ang)*(R+W*.13),y=sc.y+Math.sin(ang)*(R+W*.06);cx.strokeStyle=`rgba(69,240,184,${.35*a})`;cx.lineWidth=1.5;cx.beginPath();cx.moveTo(sc.x+Math.cos(ang)*R*.9,sc.y+Math.sin(ang)*R*.9);cx.lineTo(x,y);cx.stroke();pill(x,y+(1-a)*8,a,g)});
+  // the three real accounts, with today's real count
+  const na=eo(seg(t,8.9,9.4));
+  if(na>0&&D){const today=ilDate(new Date());D.accounts.forEach((a,i)=>{const ang=(idle?END:t)*.8+i*Math.PI*2/3,x=sc.x+Math.cos(ang)*W*.33,y=sc.y+Math.sin(ang)*H*.16,s=W*.13;
+    for(let k=0;k<3;k++){const t0=9.1+i*.35+k*.12,u=ez(seg(t,t0,t0+.45));if(!idle&&u>0&&u<1)thumb(k*7+i*5,sc.x+(x-sc.x)*u,sc.y+(y-sc.y)*u,W*.06*(1-u*.5),W*.107*(1-u*.5),1)}
+    netIcon(a.platform,x,y,s,na);cx.save();cx.globalAlpha=na;cx.fillStyle='#eef2f8';cx.font=`500 ${W*.03}px Rubik`;cx.textAlign='center';cx.fillText(NAMES[a.id],x,y+s/2+W*.04);cx.restore();
+    const n=D.posts.filter(p=>p.account==a.id&&p.day==today).length,ba=back(seg(t,9.8+i*.3,10.2+i*.3));if(ba>0)pill(x,y-s/2-W*.035,na*cl(ba),n?`היום ${n} ✓`:'היום 0',n?ACC:null)})}
+  // DOM
+  let cur=0;STEPS.forEach((s,i)=>{if(t>=s[0])cur=i});
+  STEPS.forEach((s,i)=>{const e=$('st'+i);e.className='step'+((idle||i<cur)?' done':(i==cur?' on':''));e.querySelector('i').textContent=(idle||i<cur)?'✓':i+1});
+  $('sub').textContent=idle?'נח עד הריצה הבאה':SUBS[cur];
+}
+function frame(){const t=(performance.now()-T0)/1000;if(t>=END){finish();return}draw(t);requestAnimationFrame(frame)}
+function finish(){running=false;draw(END);$('sum').classList.add('on');$('ctl').textContent='הפעלה מחדש'}
+function play(){running=true;$('sum').classList.remove('on');$('ctl').textContent='דלג';T0=performance.now();requestAnimationFrame(frame)}
+$('ctl').onclick=()=>{if(running){T0=performance.now()-END*1000}else play()};
+function summary(){const today=ilDate(new Date());const n=D.posts.filter(p=>p.day==today).length;const tot=D.accounts.reduce((s,a)=>s+a.published,0);
+  $('sumB').innerHTML=n?`היום עלו <em>${n} סרטונים</em>`:`עלו <em>${tot} סרטונים</em> עד עכשיו`;
+  $('sumS').textContent=`${tot} סרטונים מאז שהסוכן התחיל · ₪0`;}
+window.setT=t=>draw(t);
+(async()=>{
+  D=await load();render();
+  if(!D)return;
+  LINES=D.accounts.map(a=>[a.best?a.best.views.toLocaleString('he-IL')+' צפיות':'עוד לא נמדד',NAMES[a.id]]).concat([['מה הקהל אוהב',''],['איזו שעה עובדת','']]);
+  thumbs();summary();
+  try{await Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))])}catch(e){}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||new URLSearchParams(location.search).has('still'))finish();
+  else if(!new URLSearchParams(location.search).has('film'))play();
+})();
+$('refresh').onclick=async()=>{$('upd').textContent='מרענן…';const d=await load();if(d){D=d;render();thumbs();summary()}else render()};
+if('serviceWorker' in navigator&&location.protocol=='https:'&&!window.SNAP)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

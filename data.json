@@ -1,0 +1,615 @@
+{
+ "updated": "2026-12-18T20:45:09+00:00",
+ "paused": false,
+ "money_per_month": 0,
+ "accounts": [
+  {
+   "id": "builderstudio6",
+   "name": "builderstudio6",
+   "platform": "instagram",
+   "status": "active",
+   "per_day": 3,
+   "goal": "leads for the website business",
+   "published": 21,
+   "today": 2,
+   "last": {
+    "account": "builderstudio6",
+    "slug": "bs6-bike-repair-gil-he",
+    "at": "2026-12-18T14:45:01+00:00",
+    "day": "2026-12-18",
+    "link": "https://www.instagram.com/reel/DhFgc3qTWdR/",
+    "thumb": "thumbs/bs6-bike-repair-gil-he.jpg",
+    "views": null,
+    "likes": null,
+    "read_on": null
+   },
+   "views_known": 548,
+   "views_posts": 19,
+   "best": {
+    "account": "builderstudio6",
+    "slug": "bs6-shawarma-moti",
+    "at": "2026-12-12T12:00:00+00:00",
+    "day": "2026-12-12",
+    "link": "https://www.instagram.com/reel/Dg2qiIFMsG2/",
+    "thumb": "thumbs/bs6-shawarma-moti.jpg",
+    "views": 114,
+    "likes": 0,
+    "read_on": "2026-12-17"
+   },
+   "stats_read_on": "2026-12-17"
+  },
+  {
+   "id": "building",
+   "name": "building (@builderstudio6)",
+   "platform": "youtube",
+   "status": "active",
+   "per_day": 3,
+   "goal": "leads for the website business",
+   "published": 3,
+   "today": 0,
+   "last": {
+    "account": "building",
+    "slug": "bs6-flowers-dana",
+    "at": "2026-12-11T12:00:00+00:00",
+    "day": "2026-12-11",
+    "link": "https://www.youtube.com/shorts/mMxLf2jbVeY",
+    "thumb": "thumbs/bs6-flowers-dana.jpg",
+    "views": 0,
+    "likes": 0,
+    "read_on": "2026-12-13"
+   },
+   "views_known": 105,
+   "views_posts": 3,
+   "best": {
+    "account": "building",
+    "slug": "bs6-coffee-rafi",
+    "at": "2026-12-11T12:00:00+00:00",
+    "day": "2026-12-11",
+    "link": "https://www.youtube.com/shorts/o-OCCtHtOh8",
+    "thumb": "thumbs/bs6-coffee-rafi.jpg",
+    "views": 105,
+    "likes": 4,
+    "read_on": "2026-12-13"
+   },
+   "stats_read_on": "2026-12-13"
+  },
+  {
+   "id": "ultraclipsil",
+   "name": "@UltraClipsIL",
+   "platform": "youtube",
+   "status": "active",
+   "per_day": 3,
+   "goal": "1,000 real subscribers",
+   "published": 17,
+   "today": 2,
+   "last": {
+    "account": "ultraclipsil",
+    "slug": "uc-squad-ps6-2027",
+    "at": "2026-12-18T16:23:25+00:00",
+    "day": "2026-12-18",
+    "link": "https://www.youtube.com/watch?v=PqqmT2YWB6M",
+    "thumb": "thumbs/uc-squad-ps6-2027.jpg",
+    "views": null,
+    "likes": null,
+    "read_on": null
+   },
+   "views_known": 48,
+   "views_posts": 8,
+   "best": {
+    "account": "ultraclipsil",
+    "slug": "uc-san-andreas-myths",
+    "at": "2026-12-14T16:18:17+00:00",
+    "day": "2026-12-14",
+    "link": "https://www.youtube.com/watch?v=gJgqDvjDQzQ",
+    "thumb": "thumbs/uc-san-andreas-myths.jpg",
+    "views": 15,
+    "likes": 0,
+    "read_on": "2026-12-17"
+   },
+   "stats_read_on": "2026-12-17"
+  }
+ ],
+ "posts": [
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-coffee-rafi",
+   "at": "2026-12-11T12:00:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.instagram.com/reel/Dgz-svRMG9N/",
+   "thumb": "thumbs/bs6-coffee-rafi.jpg",
+   "views": 80,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-bakery-zehava",
+   "at": "2026-12-11T12:00:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.instagram.com/reel/Dgz-oTLsRLP/",
+   "thumb": "thumbs/bs6-bakery-zehava.jpg",
+   "views": 12,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-flowers-dana",
+   "at": "2026-12-11T12:00:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.instagram.com/reel/Dgz-w-5MoJe/",
+   "thumb": "thumbs/bs6-flowers-dana.jpg",
+   "views": 18,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "building",
+   "slug": "bs6-coffee-rafi",
+   "at": "2026-12-11T12:00:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.youtube.com/shorts/o-OCCtHtOh8",
+   "thumb": "thumbs/bs6-coffee-rafi.jpg",
+   "views": 105,
+   "likes": 4,
+   "read_on": "2026-12-13"
+  },
+  {
+   "account": "building",
+   "slug": "bs6-bakery-zehava",
+   "at": "2026-12-11T12:00:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.youtube.com/shorts/M2j-p3zWE8U",
+   "thumb": "thumbs/bs6-bakery-zehava.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-13"
+  },
+  {
+   "account": "building",
+   "slug": "bs6-flowers-dana",
+   "at": "2026-12-11T12:00:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.youtube.com/shorts/mMxLf2jbVeY",
+   "thumb": "thumbs/bs6-flowers-dana.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-13"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-gta-origins-2026-12-11",
+   "at": "2026-12-11T16:20:00+00:00",
+   "day": "2026-12-11",
+   "link": "https://www.youtube.com/shorts/AD8iY9QkmaM",
+   "thumb": "thumbs/uc-gta-origins-2026-12-11.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-smii7y-gta-horse-2026-12-12",
+   "at": "2026-12-12T11:09:40+00:00",
+   "day": "2026-12-12",
+   "link": "https://www.youtube.com/watch?v=RqgAr4tclGQ",
+   "thumb": null,
+   "views": 1,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-smii7y-gta-boat-2026-12-12",
+   "at": "2026-12-12T11:09:40+00:00",
+   "day": "2026-12-12",
+   "link": "https://www.youtube.com/watch?v=4eZAivGqDHc",
+   "thumb": null,
+   "views": 5,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-smii7y-gta-golf-2026-12-12",
+   "at": "2026-12-12T11:09:42+00:00",
+   "day": "2026-12-12",
+   "link": "https://www.youtube.com/watch?v=4kpWtw0pYc0",
+   "thumb": "thumbs/uc-smii7y-gta-golf-2026-12-12.jpg",
+   "views": 4,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-shawarma-moti",
+   "at": "2026-12-12T12:00:00+00:00",
+   "day": "2026-12-12",
+   "link": "https://www.instagram.com/reel/Dg2qiIFMsG2/",
+   "thumb": "thumbs/bs6-shawarma-moti.jpg",
+   "views": 114,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-nails-liat",
+   "at": "2026-12-12T12:00:00+00:00",
+   "day": "2026-12-12",
+   "link": "https://www.instagram.com/reel/Dg2qlqmB4HR/",
+   "thumb": "thumbs/bs6-nails-liat.jpg",
+   "views": 46,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-plumber-shlomo",
+   "at": "2026-12-13T08:10:14+00:00",
+   "day": "2026-12-13",
+   "link": "https://www.instagram.com/reel/Dg4apAeK__n/",
+   "thumb": "thumbs/bs6-plumber-shlomo.jpg",
+   "views": 6,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-barber-avi",
+   "at": "2026-12-13T14:48:45+00:00",
+   "day": "2026-12-13",
+   "link": "https://www.instagram.com/reel/Dg5IO8lJICn/",
+   "thumb": "thumbs/bs6-barber-avi.jpg",
+   "views": 75,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-dog-groomer-noa",
+   "at": "2026-12-13T14:51:00+00:00",
+   "day": "2026-12-13",
+   "link": "https://www.instagram.com/reel/Dg5IURTgyis/",
+   "thumb": "thumbs/bs6-dog-groomer-noa.jpg",
+   "views": 34,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-vice-city-2026-12-12",
+   "at": "2026-12-13T16:19:14+00:00",
+   "day": "2026-12-13",
+   "link": "https://www.youtube.com/watch?v=N2Xm3u90sF8",
+   "thumb": "thumbs/uc-vice-city-2026-12-12.jpg",
+   "views": 5,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-car-5-signs",
+   "at": "2026-12-13T18:59:02+00:00",
+   "day": "2026-12-13",
+   "link": "https://www.instagram.com/p/Dg5k22Blv40/",
+   "thumb": "thumbs/bs6-car-5-signs.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-car-google-profile.carousel",
+   "at": "2026-12-14T14:52:28+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.instagram.com/p/Dg73CExlFy7/",
+   "thumb": "thumbs/bs6-car-google-profile.carousel.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-pizza-quiz",
+   "at": "2026-12-14T14:52:28+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg7_yR1hSKd/",
+   "thumb": "thumbs/bs6-pizza-quiz.jpg",
+   "views": 3,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-car-whatsapp.carousel",
+   "at": "2026-12-14T14:52:28+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.instagram.com/p/Dg8Hn6tlDtU/",
+   "thumb": "thumbs/bs6-car-whatsapp.carousel.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-tutor-moshe",
+   "at": "2026-12-14T14:52:28+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg8PBysSSP3/",
+   "thumb": "thumbs/bs6-tutor-moshe.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-electrician-versus",
+   "at": "2026-12-14T14:53:03+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg7tfa-BTp9/",
+   "thumb": "thumbs/bs6-electrician-versus.jpg",
+   "views": 16,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-gta4-records",
+   "at": "2026-12-14T16:18:17+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.youtube.com/watch?v=BsbdAAjcJh0",
+   "thumb": "thumbs/uc-gta4-records.jpg",
+   "views": 14,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-san-andreas-myths",
+   "at": "2026-12-14T16:18:17+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.youtube.com/watch?v=gJgqDvjDQzQ",
+   "thumb": "thumbs/uc-san-andreas-myths.jpg",
+   "views": 15,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-tga-2026-quiz",
+   "at": "2026-12-14T16:24:46+00:00",
+   "day": "2026-12-14",
+   "link": "https://www.youtube.com/watch?v=Wx67Z1d2GfI",
+   "thumb": "thumbs/uc-tga-2026-quiz.jpg",
+   "views": 2,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-show-patisserie",
+   "at": "2026-12-15T11:00:00+00:00",
+   "day": "2026-12-15",
+   "link": "https://www.instagram.com/reel/Dg94IWGtMEt/",
+   "thumb": "thumbs/bs6-show-patisserie.jpg",
+   "views": 4,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-minecraft-deep-freeze-tf",
+   "at": "2026-12-15T16:18:30+00:00",
+   "day": "2026-12-15",
+   "link": "https://www.youtube.com/watch?v=Q-PqgJL50fU",
+   "thumb": "thumbs/uc-minecraft-deep-freeze-tf.jpg",
+   "views": 2,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-squad-fortnite-infinite",
+   "at": "2026-12-15T16:18:30+00:00",
+   "day": "2026-12-15",
+   "link": "https://www.youtube.com/watch?v=nfJCBTPb51I",
+   "thumb": "thumbs/uc-squad-fortnite-infinite.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-squad-thursday-sales",
+   "at": "2026-12-15T16:24:23+00:00",
+   "day": "2026-12-15",
+   "link": "https://www.youtube.com/watch?v=YCnVAXNLwsk",
+   "thumb": "thumbs/uc-squad-thursday-sales.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-chase-thief-en",
+   "at": "2026-12-16T12:58:37+00:00",
+   "day": "2026-12-16",
+   "link": "https://www.instagram.com/reel/DhAp-pWFjKG/",
+   "thumb": "thumbs/bs6-chase-thief-en.jpg",
+   "views": 109,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-locksmith-dudi",
+   "at": "2026-12-16T14:45:18+00:00",
+   "day": "2026-12-16",
+   "link": "https://www.instagram.com/reel/Dg-U7D5Bsui/",
+   "thumb": "thumbs/bs6-locksmith-dudi.jpg",
+   "views": 28,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-photographer-tal",
+   "at": "2026-12-16T14:45:18+00:00",
+   "day": "2026-12-16",
+   "link": "https://www.instagram.com/reel/DhAW0EOJa-J/",
+   "thumb": "thumbs/bs6-photographer-tal.jpg",
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-gta6-road-to-launch",
+   "at": "2026-12-16T16:18:12+00:00",
+   "day": "2026-12-16",
+   "link": "https://www.youtube.com/watch?v=TD6RBqAgCFg",
+   "thumb": "thumbs/uc-gta6-road-to-launch.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-guess-the-year-quiz",
+   "at": "2026-12-16T16:18:12+00:00",
+   "day": "2026-12-16",
+   "link": "https://www.youtube.com/watch?v=Te1g-hvZuO4",
+   "thumb": "thumbs/uc-guess-the-year-quiz.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-vampire-survivors-final-tf",
+   "at": "2026-12-16T16:25:40+00:00",
+   "day": "2026-12-16",
+   "link": "https://www.youtube.com/watch?v=gIfbV1Fr9Po",
+   "thumb": "thumbs/uc-vampire-survivors-final-tf.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-cleaning-quiz",
+   "at": "2026-12-17T14:45:01+00:00",
+   "day": "2026-12-17",
+   "link": "https://www.instagram.com/reel/DhBIF7Hh85A/",
+   "thumb": "thumbs/bs6-cleaning-quiz.jpg",
+   "views": 3,
+   "likes": 0,
+   "read_on": "2026-12-17"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-fortnite-winterfest-live-tf",
+   "at": "2026-12-17T16:25:54+00:00",
+   "day": "2026-12-17",
+   "link": "https://www.youtube.com/watch?v=7XZtyYNHMSQ",
+   "thumb": "thumbs/uc-fortnite-winterfest-live-tf.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-mystery-bakery-en",
+   "at": "2026-12-18T14:45:01+00:00",
+   "day": "2026-12-18",
+   "link": "https://www.instagram.com/reel/DhDhpPBRveD/",
+   "thumb": "thumbs/bs6-mystery-bakery-en.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-bike-repair-gil-he",
+   "at": "2026-12-18T14:45:01+00:00",
+   "day": "2026-12-18",
+   "link": "https://www.instagram.com/reel/DhFgc3qTWdR/",
+   "thumb": "thumbs/bs6-bike-repair-gil-he.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-emoji-guess-1",
+   "at": "2026-12-18T16:18:20+00:00",
+   "day": "2026-12-18",
+   "link": "https://www.youtube.com/watch?v=imLyGrWLyOU",
+   "thumb": "thumbs/uc-emoji-guess-1.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-squad-ps6-2027",
+   "at": "2026-12-18T16:23:25+00:00",
+   "day": "2026-12-18",
+   "link": "https://www.youtube.com/watch?v=PqqmT2YWB6M",
+   "thumb": "thumbs/uc-squad-ps6-2027.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  }
+ ],
+ "schedule": [
+  {
+   "name": "ריילס לעסק",
+   "accounts": [
+    "builderstudio6",
+    "building"
+   ],
+   "time": "16:43",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "שורטס ל-UltraClipsIL",
+   "accounts": [
+    "ultraclipsil"
+   ],
+   "time": "18:17",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "מחקר שבועי",
+   "accounts": [],
+   "time": "21:23",
+   "days": [
+    6
+   ]
+  }
+ ],
+ "bank": {
+  "builderstudio6-showcase": 0,
+  "ultraclipsil": 1,
+  "builderstudio6": 1,
+  "builderstudio6-carousels": 1
+ },
+ "site": "benmor2026.com"
+}
