@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:12:12+00:00",
+ "updated": "2026-12-19T08:07:24+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -11,7 +11,7 @@
    "per_day": 3,
    "goal": "leads for the website business",
    "published": 22,
-   "today": 3,
+   "today": 0,
    "last": {
     "account": "builderstudio6",
     "slug": "bs6-agent-dashboard-v2",
@@ -80,15 +80,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "1,000 real subscribers",
-   "published": 14,
-   "today": 2,
+   "published": 15,
+   "today": 1,
    "last": {
     "account": "ultraclipsil",
-    "slug": "uc-squad-ps6-2027",
-    "at": "2026-12-18T16:23:25+00:00",
-    "day": "2026-12-18",
-    "link": "https://www.youtube.com/watch?v=PqqmT2YWB6M",
-    "thumb": "thumbs/uc-squad-ps6-2027.jpg",
+    "slug": "uc-toon-in-this-town-gta6",
+    "at": "2026-12-19T08:07:24+00:00",
+    "day": "2026-12-19",
+    "link": "https://www.youtube.com/shorts/7FkinQBu7Zw",
+    "thumb": "thumbs/uc-toon-in-this-town-gta6.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -538,6 +538,17 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-gta6",
+   "at": "2026-12-19T08:07:24+00:00",
+   "day": "2026-12-19",
+   "link": "https://www.youtube.com/shorts/7FkinQBu7Zw",
+   "thumb": "thumbs/uc-toon-in-this-town-gta6.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -585,7 +596,7 @@
  ],
  "bank": {
   "builderstudio6-showcase": 0,
-  "ultraclipsil": 1,
+  "ultraclipsil": 0,
   "builderstudio6": 1,
   "builderstudio6-carousels": 1
  },
