@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:07:24+00:00",
+ "updated": "2026-12-19T10:55:16+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -56,9 +56,9 @@
     "thumb": "thumbs/bs6-flowers-dana.jpg",
     "views": 0,
     "likes": 0,
-    "read_on": "2026-12-13"
+    "read_on": "2026-12-19"
    },
-   "views_known": 105,
+   "views_known": 106,
    "views_posts": 3,
    "best": {
     "account": "building",
@@ -69,9 +69,9 @@
     "thumb": "thumbs/bs6-coffee-rafi.jpg",
     "views": 105,
     "likes": 4,
-    "read_on": "2026-12-13"
+    "read_on": "2026-12-19"
    },
-   "stats_read_on": "2026-12-13"
+   "stats_read_on": "2026-12-19"
   },
   {
    "id": "ultraclipsil",
@@ -89,24 +89,24 @@
     "day": "2026-12-19",
     "link": "https://www.youtube.com/shorts/7FkinQBu7Zw",
     "thumb": "thumbs/uc-toon-in-this-town-gta6.jpg",
-    "views": null,
-    "likes": null,
-    "read_on": null
+    "views": 0,
+    "likes": 0,
+    "read_on": "2026-12-19"
    },
-   "views_known": 38,
-   "views_posts": 5,
+   "views_known": 303,
+   "views_posts": 14,
    "best": {
     "account": "ultraclipsil",
-    "slug": "uc-san-andreas-myths",
-    "at": "2026-12-14T16:18:17+00:00",
-    "day": "2026-12-14",
-    "link": "https://www.youtube.com/watch?v=gJgqDvjDQzQ",
-    "thumb": "thumbs/uc-san-andreas-myths.jpg",
-    "views": 15,
+    "slug": "uc-gta-origins-2026-12-11",
+    "at": "2026-12-11T16:20:00+00:00",
+    "day": "2026-12-11",
+    "link": "https://www.youtube.com/shorts/AD8iY9QkmaM",
+    "thumb": "thumbs/uc-gta-origins-2026-12-11.jpg",
+    "views": 139,
     "likes": 0,
-    "read_on": "2026-12-17"
+    "read_on": "2026-12-19"
    },
-   "stats_read_on": "2026-12-17"
+   "stats_read_on": "2026-12-19"
   }
  ],
  "posts": [
@@ -152,7 +152,7 @@
    "thumb": "thumbs/bs6-coffee-rafi.jpg",
    "views": 105,
    "likes": 4,
-   "read_on": "2026-12-13"
+   "read_on": "2026-12-19"
   },
   {
    "account": "building",
@@ -161,9 +161,9 @@
    "day": "2026-12-11",
    "link": "https://www.youtube.com/shorts/M2j-p3zWE8U",
    "thumb": "thumbs/bs6-bakery-zehava.jpg",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "read_on": "2026-12-13"
+   "read_on": "2026-12-19"
   },
   {
    "account": "building",
@@ -174,7 +174,7 @@
    "thumb": "thumbs/bs6-flowers-dana.jpg",
    "views": 0,
    "likes": 0,
-   "read_on": "2026-12-13"
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -183,9 +183,9 @@
    "day": "2026-12-11",
    "link": "https://www.youtube.com/shorts/AD8iY9QkmaM",
    "thumb": "thumbs/uc-gta-origins-2026-12-11.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 139,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -251,7 +251,7 @@
    "thumb": "thumbs/uc-vice-city-2026-12-12.jpg",
    "views": 5,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -326,9 +326,9 @@
    "day": "2026-12-14",
    "link": "https://www.youtube.com/watch?v=BsbdAAjcJh0",
    "thumb": "thumbs/uc-gta4-records.jpg",
-   "views": 14,
+   "views": 19,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -337,9 +337,9 @@
    "day": "2026-12-14",
    "link": "https://www.youtube.com/watch?v=gJgqDvjDQzQ",
    "thumb": "thumbs/uc-san-andreas-myths.jpg",
-   "views": 15,
-   "likes": 0,
-   "read_on": "2026-12-17"
+   "views": 28,
+   "likes": 1,
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -348,9 +348,9 @@
    "day": "2026-12-14",
    "link": "https://www.youtube.com/watch?v=Wx67Z1d2GfI",
    "thumb": "thumbs/uc-tga-2026-quiz.jpg",
-   "views": 2,
+   "views": 3,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -370,9 +370,9 @@
    "day": "2026-12-15",
    "link": "https://www.youtube.com/watch?v=Q-PqgJL50fU",
    "thumb": "thumbs/uc-minecraft-deep-freeze-tf.jpg",
-   "views": 2,
+   "views": 5,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -381,9 +381,9 @@
    "day": "2026-12-15",
    "link": "https://www.youtube.com/watch?v=nfJCBTPb51I",
    "thumb": "thumbs/uc-squad-fortnite-infinite.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 18,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -392,9 +392,9 @@
    "day": "2026-12-15",
    "link": "https://www.youtube.com/watch?v=YCnVAXNLwsk",
    "thumb": "thumbs/uc-squad-thursday-sales.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 1,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -436,9 +436,9 @@
    "day": "2026-12-16",
    "link": "https://www.youtube.com/watch?v=TD6RBqAgCFg",
    "thumb": "thumbs/uc-gta6-road-to-launch.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 32,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -447,9 +447,9 @@
    "day": "2026-12-16",
    "link": "https://www.youtube.com/watch?v=Te1g-hvZuO4",
    "thumb": "thumbs/uc-guess-the-year-quiz.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 3,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "ultraclipsil",
@@ -458,9 +458,9 @@
    "day": "2026-12-16",
    "link": "https://www.youtube.com/watch?v=gIfbV1Fr9Po",
    "thumb": "thumbs/uc-vampire-survivors-final-tf.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 20,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -480,9 +480,9 @@
    "day": "2026-12-17",
    "link": "https://www.youtube.com/watch?v=7XZtyYNHMSQ",
    "thumb": "thumbs/uc-fortnite-winterfest-live-tf.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 15,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -524,9 +524,9 @@
    "day": "2026-12-18",
    "link": "https://www.youtube.com/watch?v=PqqmT2YWB6M",
    "thumb": "thumbs/uc-squad-ps6-2027.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 15,
+   "likes": 0,
+   "read_on": "2026-12-19"
   },
   {
    "account": "builderstudio6",
@@ -546,9 +546,9 @@
    "day": "2026-12-19",
    "link": "https://www.youtube.com/shorts/7FkinQBu7Zw",
    "thumb": "thumbs/uc-toon-in-this-town-gta6.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-19"
   }
  ],
  "schedule": [
