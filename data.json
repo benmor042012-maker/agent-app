@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:55:16+00:00",
+ "updated": "2026-12-19T15:30:11+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -10,15 +10,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "leads for the website business",
-   "published": 22,
-   "today": 0,
+   "published": 24,
+   "today": 2,
    "last": {
     "account": "builderstudio6",
-    "slug": "bs6-agent-dashboard-v2",
-    "at": "2026-12-18T21:12:11+00:00",
-    "day": "2026-12-18",
-    "link": "https://www.instagram.com/reel/DhGr_g9BkGp/",
-    "thumb": "thumbs/bs6-agent-dashboard-v2.jpg",
+    "slug": "bs6-gym-jogger-he",
+    "at": "2026-12-19T14:45:43+00:00",
+    "day": "2026-12-19",
+    "link": "https://www.instagram.com/reel/DhIFMzrB9ln/",
+    "thumb": "thumbs/bs6-gym-jogger-he.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -549,6 +549,28 @@
    "views": 0,
    "likes": 0,
    "read_on": "2026-12-19"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-watchmaker-family-en",
+   "at": "2026-12-19T14:45:43+00:00",
+   "day": "2026-12-19",
+   "link": "https://www.instagram.com/reel/DhGGK57BH50/",
+   "thumb": "thumbs/bs6-watchmaker-family-en.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-gym-jogger-he",
+   "at": "2026-12-19T14:45:43+00:00",
+   "day": "2026-12-19",
+   "link": "https://www.instagram.com/reel/DhIFMzrB9ln/",
+   "thumb": "thumbs/bs6-gym-jogger-he.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
