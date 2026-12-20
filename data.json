@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:30:34+00:00",
+ "updated": "2026-12-20T17:30:16+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -80,15 +80,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "1,000 real subscribers",
-   "published": 16,
-   "today": 0,
+   "published": 18,
+   "today": 2,
    "last": {
     "account": "ultraclipsil",
-    "slug": "uc-emoji-guess-2",
-    "at": "2026-12-19T16:18:32+00:00",
-    "day": "2026-12-19",
-    "link": "https://www.youtube.com/watch?v=5SwvHKpxkSw",
-    "thumb": "thumbs/uc-emoji-guess-2.jpg",
+    "slug": "uc-toon-in-this-town-steam-sale",
+    "at": "2026-12-20T16:18:19+00:00",
+    "day": "2026-12-20",
+    "link": "https://www.youtube.com/watch?v=0OlIKDMSp3o",
+    "thumb": "thumbs/uc-toon-in-this-town-steam-sale.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -615,6 +615,28 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-gta-sprint",
+   "at": "2026-12-20T16:18:19+00:00",
+   "day": "2026-12-20",
+   "link": "https://www.youtube.com/watch?v=4D16ifDv9j8",
+   "thumb": "thumbs/uc-toon-in-this-town-gta-sprint.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-steam-sale",
+   "at": "2026-12-20T16:18:19+00:00",
+   "day": "2026-12-20",
+   "link": "https://www.youtube.com/watch?v=0OlIKDMSp3o",
+   "thumb": "thumbs/uc-toon-in-this-town-steam-sale.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -662,7 +684,7 @@
  ],
  "bank": {
   "builderstudio6-showcase": 0,
-  "ultraclipsil": 10,
+  "ultraclipsil": 9,
   "builderstudio6": 7,
   "builderstudio6-carousels": 1
  },
