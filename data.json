@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:30:05+00:00",
+ "updated": "2026-12-20T15:30:34+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -10,15 +10,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "leads for the website business",
-   "published": 24,
-   "today": 2,
+   "published": 27,
+   "today": 3,
    "last": {
     "account": "builderstudio6",
-    "slug": "bs6-gym-jogger-he",
-    "at": "2026-12-19T14:45:43+00:00",
-    "day": "2026-12-19",
-    "link": "https://www.instagram.com/reel/DhIFMzrB9ln/",
-    "thumb": "thumbs/bs6-gym-jogger-he.jpg",
+    "slug": "bs6-optician-hug-en",
+    "at": "2026-12-20T14:45:28+00:00",
+    "day": "2026-12-20",
+    "link": "https://www.instagram.com/reel/DhLHw0QSBc0/",
+    "thumb": "thumbs/bs6-optician-hug-en.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -81,7 +81,7 @@
    "per_day": 3,
    "goal": "1,000 real subscribers",
    "published": 16,
-   "today": 2,
+   "today": 0,
    "last": {
     "account": "ultraclipsil",
     "slug": "uc-emoji-guess-2",
@@ -582,6 +582,39 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-florist-nye-en",
+   "at": "2026-12-20T14:45:28+00:00",
+   "day": "2026-12-20",
+   "link": "https://www.instagram.com/reel/DhIorR0BAPX/",
+   "thumb": "thumbs/bs6-florist-nye-en.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-mystery-phonefix-en",
+   "at": "2026-12-20T14:45:28+00:00",
+   "day": "2026-12-20",
+   "link": "https://www.instagram.com/reel/DhKsXywhf_Z/",
+   "thumb": "thumbs/bs6-mystery-phonefix-en.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-optician-hug-en",
+   "at": "2026-12-20T14:45:28+00:00",
+   "day": "2026-12-20",
+   "link": "https://www.instagram.com/reel/DhLHw0QSBc0/",
+   "thumb": "thumbs/bs6-optician-hug-en.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -629,8 +662,8 @@
  ],
  "bank": {
   "builderstudio6-showcase": 0,
-  "ultraclipsil": 4,
-  "builderstudio6": 1,
+  "ultraclipsil": 10,
+  "builderstudio6": 7,
   "builderstudio6-carousels": 1
  },
  "site": "benmor2026.com"
