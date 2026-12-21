@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:53:51+00:00",
+ "updated": "2026-12-21T15:30:13+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -10,21 +10,21 @@
    "status": "active",
    "per_day": 3,
    "goal": "leads for the website business",
-   "published": 27,
-   "today": 0,
+   "published": 29,
+   "today": 2,
    "last": {
     "account": "builderstudio6",
-    "slug": "bs6-optician-hug-en",
-    "at": "2026-12-20T14:45:28+00:00",
-    "day": "2026-12-20",
-    "link": "https://www.instagram.com/reel/DhLHw0QSBc0/",
-    "thumb": "thumbs/bs6-optician-hug-en.jpg",
+    "slug": "bs6-locksmith-dinner-en",
+    "at": "2026-12-21T14:57:17+00:00",
+    "day": "2026-12-21",
+    "link": "https://www.instagram.com/reel/DhNviIPPAtQ/",
+    "thumb": "thumbs/bs6-locksmith-dinner-en.jpg",
     "views": null,
     "likes": null,
     "read_on": null
    },
-   "views_known": 1207,
-   "views_posts": 26,
+   "views_known": 1322,
+   "views_posts": 27,
    "best": {
     "account": "builderstudio6",
     "slug": "bs6-watchmaker-family-en",
@@ -637,6 +637,28 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-cobbler-party-en",
+   "at": "2026-12-21T14:48:25+00:00",
+   "day": "2026-12-21",
+   "link": "https://www.instagram.com/reel/DhLjT99TuZf/",
+   "thumb": "thumbs/bs6-cobbler-party-en.jpg",
+   "views": 115,
+   "likes": 1,
+   "read_on": "2026-12-21"
+  },
+  {
+   "account": "builderstudio6",
+   "slug": "bs6-locksmith-dinner-en",
+   "at": "2026-12-21T14:57:17+00:00",
+   "day": "2026-12-21",
+   "link": "https://www.instagram.com/reel/DhNviIPPAtQ/",
+   "thumb": "thumbs/bs6-locksmith-dinner-en.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -685,7 +707,7 @@
  "bank": {
   "builderstudio6-showcase": 0,
   "ultraclipsil": 9,
-  "builderstudio6": 5,
+  "builderstudio6": 3,
   "builderstudio6-carousels": 1
  },
  "site": "benmor2026.com"
