@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:30:16+00:00",
+ "updated": "2026-12-21T10:53:51+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -11,7 +11,7 @@
    "per_day": 3,
    "goal": "leads for the website business",
    "published": 27,
-   "today": 3,
+   "today": 0,
    "last": {
     "account": "builderstudio6",
     "slug": "bs6-optician-hug-en",
@@ -23,20 +23,20 @@
     "likes": null,
     "read_on": null
    },
-   "views_known": 548,
-   "views_posts": 19,
+   "views_known": 1207,
+   "views_posts": 26,
    "best": {
     "account": "builderstudio6",
-    "slug": "bs6-shawarma-moti",
-    "at": "2026-12-12T12:00:00+00:00",
-    "day": "2026-12-12",
-    "link": "https://www.instagram.com/reel/Dg2qiIFMsG2/",
-    "thumb": "thumbs/bs6-shawarma-moti.jpg",
-    "views": 114,
+    "slug": "bs6-watchmaker-family-en",
+    "at": "2026-12-19T14:45:43+00:00",
+    "day": "2026-12-19",
+    "link": "https://www.instagram.com/reel/DhGGK57BH50/",
+    "thumb": "thumbs/bs6-watchmaker-family-en.jpg",
+    "views": 151,
     "likes": 0,
-    "read_on": "2026-12-17"
+    "read_on": "2026-12-21"
    },
-   "stats_read_on": "2026-12-17"
+   "stats_read_on": "2026-12-21"
   },
   {
    "id": "building",
@@ -81,7 +81,7 @@
    "per_day": 3,
    "goal": "1,000 real subscribers",
    "published": 18,
-   "today": 2,
+   "today": 0,
    "last": {
     "account": "ultraclipsil",
     "slug": "uc-toon-in-this-town-steam-sale",
@@ -119,7 +119,7 @@
    "thumb": "thumbs/bs6-coffee-rafi.jpg",
    "views": 80,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -130,7 +130,7 @@
    "thumb": "thumbs/bs6-bakery-zehava.jpg",
    "views": 12,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -141,7 +141,7 @@
    "thumb": "thumbs/bs6-flowers-dana.jpg",
    "views": 18,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "building",
@@ -196,7 +196,7 @@
    "thumb": "thumbs/bs6-shawarma-moti.jpg",
    "views": 114,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -207,7 +207,7 @@
    "thumb": "thumbs/bs6-nails-liat.jpg",
    "views": 46,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -218,7 +218,7 @@
    "thumb": "thumbs/bs6-plumber-shlomo.jpg",
    "views": 6,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -229,7 +229,7 @@
    "thumb": "thumbs/bs6-barber-avi.jpg",
    "views": 75,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -240,7 +240,7 @@
    "thumb": "thumbs/bs6-dog-groomer-noa.jpg",
    "views": 34,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -262,7 +262,7 @@
    "thumb": "thumbs/bs6-car-5-signs.jpg",
    "views": 0,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -273,7 +273,7 @@
    "thumb": "thumbs/bs6-car-google-profile.carousel.jpg",
    "views": 0,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -284,7 +284,7 @@
    "thumb": "thumbs/bs6-pizza-quiz.jpg",
    "views": 3,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -295,7 +295,7 @@
    "thumb": "thumbs/bs6-car-whatsapp.carousel.jpg",
    "views": 0,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -306,7 +306,7 @@
    "thumb": "thumbs/bs6-tutor-moshe.jpg",
    "views": 0,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -317,7 +317,7 @@
    "thumb": "thumbs/bs6-electrician-versus.jpg",
    "views": 16,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -361,7 +361,7 @@
    "thumb": "thumbs/bs6-show-patisserie.jpg",
    "views": 4,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -405,7 +405,7 @@
    "thumb": "thumbs/bs6-chase-thief-en.jpg",
    "views": 109,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -416,7 +416,7 @@
    "thumb": "thumbs/bs6-locksmith-dudi.jpg",
    "views": 28,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -427,7 +427,7 @@
    "thumb": "thumbs/bs6-photographer-tal.jpg",
    "views": 0,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -471,7 +471,7 @@
    "thumb": "thumbs/bs6-cleaning-quiz.jpg",
    "views": 3,
    "likes": 0,
-   "read_on": "2026-12-17"
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -491,9 +491,9 @@
    "day": "2026-12-18",
    "link": "https://www.instagram.com/reel/DhDhpPBRveD/",
    "thumb": "thumbs/bs6-mystery-bakery-en.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 75,
+   "likes": 1,
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -502,9 +502,9 @@
    "day": "2026-12-18",
    "link": "https://www.instagram.com/reel/DhFgc3qTWdR/",
    "thumb": "thumbs/bs6-bike-repair-gil-he.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 33,
+   "likes": 0,
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -535,9 +535,9 @@
    "day": "2026-12-18",
    "link": "https://www.instagram.com/reel/DhGr_g9BkGp/",
    "thumb": "thumbs/bs6-agent-dashboard-v2.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 0,
+   "likes": 0,
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -557,9 +557,9 @@
    "day": "2026-12-19",
    "link": "https://www.instagram.com/reel/DhGGK57BH50/",
    "thumb": "thumbs/bs6-watchmaker-family-en.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 151,
+   "likes": 0,
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -568,9 +568,9 @@
    "day": "2026-12-19",
    "link": "https://www.instagram.com/reel/DhIFMzrB9ln/",
    "thumb": "thumbs/bs6-gym-jogger-he.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 140,
+   "likes": 1,
+   "read_on": "2026-12-21"
   },
   {
    "account": "ultraclipsil",
@@ -590,9 +590,9 @@
    "day": "2026-12-20",
    "link": "https://www.instagram.com/reel/DhIorR0BAPX/",
    "thumb": "thumbs/bs6-florist-nye-en.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 122,
+   "likes": 0,
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -601,9 +601,9 @@
    "day": "2026-12-20",
    "link": "https://www.instagram.com/reel/DhKsXywhf_Z/",
    "thumb": "thumbs/bs6-mystery-phonefix-en.jpg",
-   "views": null,
-   "likes": null,
-   "read_on": null
+   "views": 138,
+   "likes": 0,
+   "read_on": "2026-12-21"
   },
   {
    "account": "builderstudio6",
@@ -685,7 +685,7 @@
  "bank": {
   "builderstudio6-showcase": 0,
   "ultraclipsil": 9,
-  "builderstudio6": 7,
+  "builderstudio6": 5,
   "builderstudio6-carousels": 1
  },
  "site": "benmor2026.com"
