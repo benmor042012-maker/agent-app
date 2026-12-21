@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:30:13+00:00",
+ "updated": "2026-12-21T17:30:16+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -80,15 +80,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "1,000 real subscribers",
-   "published": 18,
-   "today": 0,
+   "published": 21,
+   "today": 3,
    "last": {
     "account": "ultraclipsil",
-    "slug": "uc-toon-in-this-town-steam-sale",
-    "at": "2026-12-20T16:18:19+00:00",
-    "day": "2026-12-20",
-    "link": "https://www.youtube.com/watch?v=0OlIKDMSp3o",
-    "thumb": "thumbs/uc-toon-in-this-town-steam-sale.jpg",
+    "slug": "uc-toon-in-this-town-wanted-stars",
+    "at": "2026-12-21T16:34:04+00:00",
+    "day": "2026-12-21",
+    "link": "https://www.youtube.com/watch?v=jdKKN8NjUmQ",
+    "thumb": "thumbs/uc-toon-in-this-town-wanted-stars.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -659,6 +659,39 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-achievements",
+   "at": "2026-12-21T16:34:04+00:00",
+   "day": "2026-12-21",
+   "link": "https://www.youtube.com/watch?v=ypI4GfjFapA",
+   "thumb": "thumbs/uc-toon-in-this-town-achievements.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-snowball-fights",
+   "at": "2026-12-21T16:34:04+00:00",
+   "day": "2026-12-21",
+   "link": "https://www.youtube.com/watch?v=xedNvRmDW6s",
+   "thumb": "thumbs/uc-toon-in-this-town-snowball-fights.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-wanted-stars",
+   "at": "2026-12-21T16:34:04+00:00",
+   "day": "2026-12-21",
+   "link": "https://www.youtube.com/watch?v=jdKKN8NjUmQ",
+   "thumb": "thumbs/uc-toon-in-this-town-wanted-stars.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -706,7 +739,7 @@
  ],
  "bank": {
   "builderstudio6-showcase": 0,
-  "ultraclipsil": 9,
+  "ultraclipsil": 7,
   "builderstudio6": 3,
   "builderstudio6-carousels": 1
  },
