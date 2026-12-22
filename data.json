@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:30:31+00:00",
+ "updated": "2026-12-22T17:30:16+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -80,15 +80,15 @@
    "status": "active",
    "per_day": 3,
    "goal": "1,000 real subscribers",
-   "published": 21,
-   "today": 0,
+   "published": 24,
+   "today": 3,
    "last": {
     "account": "ultraclipsil",
-    "slug": "uc-toon-in-this-town-wanted-stars",
-    "at": "2026-12-21T16:34:04+00:00",
-    "day": "2026-12-21",
-    "link": "https://www.youtube.com/watch?v=jdKKN8NjUmQ",
-    "thumb": "thumbs/uc-toon-in-this-town-wanted-stars.jpg",
+    "slug": "uc-toon-in-this-town-christmas-update",
+    "at": "2026-12-22T16:18:42+00:00",
+    "day": "2026-12-22",
+    "link": "https://www.youtube.com/watch?v=QO3uTeEZmtI",
+    "thumb": "thumbs/uc-toon-in-this-town-christmas-update.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -714,6 +714,39 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-afk",
+   "at": "2026-12-22T16:18:42+00:00",
+   "day": "2026-12-22",
+   "link": "https://www.youtube.com/watch?v=8KO9_xXDJqk",
+   "thumb": "thumbs/uc-toon-in-this-town-afk.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-babies",
+   "at": "2026-12-22T16:18:42+00:00",
+   "day": "2026-12-22",
+   "link": "https://www.youtube.com/watch?v=OMKDnGyD1gc",
+   "thumb": "thumbs/uc-toon-in-this-town-babies.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-toon-in-this-town-christmas-update",
+   "at": "2026-12-22T16:18:42+00:00",
+   "day": "2026-12-22",
+   "link": "https://www.youtube.com/watch?v=QO3uTeEZmtI",
+   "thumb": "thumbs/uc-toon-in-this-town-christmas-update.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -761,7 +794,7 @@
  ],
  "bank": {
   "builderstudio6-showcase": 0,
-  "ultraclipsil": 7,
+  "ultraclipsil": 6,
   "builderstudio6": 2,
   "builderstudio6-carousels": 1
  },
