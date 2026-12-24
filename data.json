@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:30:03+00:00",
+ "updated": "2026-12-24T15:30:02+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -81,7 +81,7 @@
    "per_day": 1,
    "goal": "1,000 real subscribers",
    "published": 27,
-   "today": 3,
+   "today": 0,
    "last": {
     "account": "ultraclipsil",
     "slug": "uc-toon-in-this-town-part-two",
