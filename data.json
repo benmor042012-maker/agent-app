@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:30:02+00:00",
+ "updated": "2026-12-24T17:31:12+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -80,15 +80,15 @@
    "status": "active",
    "per_day": 1,
    "goal": "1,000 real subscribers",
-   "published": 27,
-   "today": 0,
+   "published": 28,
+   "today": 1,
    "last": {
     "account": "ultraclipsil",
-    "slug": "uc-toon-in-this-town-part-two",
-    "at": "2026-12-23T16:18:57+00:00",
-    "day": "2026-12-23",
-    "link": "https://www.youtube.com/watch?v=B-_4_JS-Mec",
-    "thumb": "thumbs/uc-toon-in-this-town-part-two.jpg",
+    "slug": "uc-series-prom-30-day01",
+    "at": "2026-12-24T16:18:50+00:00",
+    "day": "2026-12-24",
+    "link": "https://www.youtube.com/watch?v=5ENbnAWlGlo",
+    "thumb": "thumbs/uc-series-prom-30-day01.jpg",
     "views": null,
     "likes": null,
     "read_on": null
@@ -110,17 +110,6 @@
   }
  ],
  "posts": [
-  {
-   "account": "building",
-   "slug": "bs6-coffee-rafi",
-   "at": "2026-12-11T12:00:00+00:00",
-   "day": "2026-12-11",
-   "link": "https://www.youtube.com/shorts/o-OCCtHtOh8",
-   "thumb": "thumbs/bs6-coffee-rafi.jpg",
-   "views": 107,
-   "likes": 4,
-   "read_on": "2026-12-23"
-  },
   {
    "account": "building",
    "slug": "bs6-bakery-zehava",
@@ -769,6 +758,17 @@
    "views": null,
    "likes": null,
    "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-series-prom-30-day01",
+   "at": "2026-12-24T16:18:50+00:00",
+   "day": "2026-12-24",
+   "link": "https://www.youtube.com/watch?v=5ENbnAWlGlo",
+   "thumb": "thumbs/uc-series-prom-30-day01.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -816,7 +816,7 @@
  ],
  "bank": {
   "builderstudio6-showcase": 2,
-  "ultraclipsil": 8,
+  "ultraclipsil": 7,
   "builderstudio6": 2,
   "builderstudio6-carousels": 1
  },
