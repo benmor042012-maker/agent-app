@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:30:23+00:00",
+ "updated": "2026-12-25T17:30:09+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -80,18 +80,18 @@
    "status": "active",
    "per_day": 1,
    "goal": "1,000 real subscribers",
-   "published": 28,
-   "today": 0,
+   "published": 30,
+   "today": 2,
    "last": {
     "account": "ultraclipsil",
-    "slug": "uc-series-prom-30-day01",
-    "at": "2026-12-24T16:18:50+00:00",
-    "day": "2026-12-24",
-    "link": "https://www.youtube.com/watch?v=5ENbnAWlGlo",
-    "thumb": "thumbs/uc-series-prom-30-day01.jpg",
-    "views": 84,
-    "likes": 2,
-    "read_on": "2026-12-25"
+    "slug": "uc-series-prom-30-day03",
+    "at": "2026-12-25T16:46:53+00:00",
+    "day": "2026-12-25",
+    "link": "https://www.youtube.com/watch?v=C2d7uJM5FNw",
+    "thumb": "thumbs/uc-series-prom-30-day03.jpg",
+    "views": null,
+    "likes": null,
+    "read_on": null
    },
    "views_known": 10331,
    "views_posts": 26,
@@ -110,28 +110,6 @@
   }
  ],
  "posts": [
-  {
-   "account": "building",
-   "slug": "bs6-bakery-zehava",
-   "at": "2026-12-11T12:00:00+00:00",
-   "day": "2026-12-11",
-   "link": "https://www.youtube.com/shorts/M2j-p3zWE8U",
-   "thumb": "thumbs/bs6-bakery-zehava.jpg",
-   "views": 1,
-   "likes": 0,
-   "read_on": "2026-12-25"
-  },
-  {
-   "account": "building",
-   "slug": "bs6-flowers-dana",
-   "at": "2026-12-11T12:00:00+00:00",
-   "day": "2026-12-11",
-   "link": "https://www.youtube.com/shorts/mMxLf2jbVeY",
-   "thumb": "thumbs/bs6-flowers-dana.jpg",
-   "views": 0,
-   "likes": 0,
-   "read_on": "2026-12-25"
-  },
   {
    "account": "ultraclipsil",
    "slug": "uc-gta-origins-2026-12-11",
@@ -769,6 +747,28 @@
    "views": 84,
    "likes": 2,
    "read_on": "2026-12-25"
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-series-prom-30-day02",
+   "at": "2026-12-25T16:20:01+00:00",
+   "day": "2026-12-25",
+   "link": "https://www.youtube.com/watch?v=vg8u3FS7D1g",
+   "thumb": "thumbs/uc-series-prom-30-day02.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
+  },
+  {
+   "account": "ultraclipsil",
+   "slug": "uc-series-prom-30-day03",
+   "at": "2026-12-25T16:46:53+00:00",
+   "day": "2026-12-25",
+   "link": "https://www.youtube.com/watch?v=C2d7uJM5FNw",
+   "thumb": "thumbs/uc-series-prom-30-day03.jpg",
+   "views": null,
+   "likes": null,
+   "read_on": null
   }
  ],
  "schedule": [
@@ -816,7 +816,7 @@
  ],
  "bank": {
   "builderstudio6-showcase": 0,
-  "ultraclipsil": 6,
+  "ultraclipsil": 8,
   "builderstudio6": 2,
   "builderstudio6-carousels": 1
  },
