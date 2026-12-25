@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:54:03+00:00",
+ "updated": "2026-12-25T15:30:23+00:00",
  "paused": false,
  "money_per_month": 0,
  "accounts": [
@@ -815,7 +815,7 @@
   }
  ],
  "bank": {
-  "builderstudio6-showcase": 2,
+  "builderstudio6-showcase": 0,
   "ultraclipsil": 6,
   "builderstudio6": 2,
   "builderstudio6-carousels": 1
